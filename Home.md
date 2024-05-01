@@ -1,4 +1,4 @@
-# SEC-345 wiki!
+# Tech Journal entries for SEC-345
 
 ***
 
