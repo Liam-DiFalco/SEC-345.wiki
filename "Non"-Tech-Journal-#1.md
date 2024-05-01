@@ -55,6 +55,9 @@
 **Benefits/Value:** The GLBA modernized the financial industry, fostering innovation and competition. It also introduced transparency in information-sharing practices, giving consumers more control.
 
 **Drawbacks/Challenges/Weaknesses:** Critics argue that the GLBA has less substance when it comes to privacy and security guidelines than other laws, such as HIPAA. They also argue that the implementation of GLBA can be costly and time-consuming for businesses.
+
+***
+
 ### Sarbanes-Oxley Act (SOX)
 
 **History and Background:**  The SOX Act is a federal act passed in 2002 with bipartisan congressional support to improve auditing and public disclosure in response to several accounting scandals in the early 2000s. The act was named after the bill sponsors, Senator Paul Sarbanes and  Representative Michael Oxley.
