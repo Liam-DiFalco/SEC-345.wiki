@@ -35,16 +35,28 @@
     Benefits/Value: PCI-DSS helps to reduce credit card data breaches and fraud[21].
     Drawbacks/Challenges/Weaknesses: The implementation of PCI-DSS can be costly and time-consuming for businesses[27].
 
-Gramm-Leach-Bliley Act (GLBA)
 
-    History and Background: The GLBA, also known as the Financial Services Modernization Act of 1999, was enacted on November 12, 1999[21][13]. It was introduced in response to the financial failures of the Great Depression[4]. The Act was introduced by Senator Phil Gramm and Representatives James Leach[21].
-    General Description: GLBA is a U.S. federal law that modernized compliance requirements for financial services[13]. It requires financial institutions to explain their information-sharing practices to their customers and to safeguard sensitive data[2][13].
-    Who Must Comply: The Act applies to all businesses, regardless of size, that are ‘significantly engaged’ in providing financial products or services[13].
-    Specific Controls/Requirements: The GLBA requires financial institutions to adopt internal procedures for ensuring accuracy of financial statements and makes the CEO and CFO directly responsible for the accuracy, documentation, and submission of the financial reports and internal control structure[10].
-    Enforcement Mechanisms and Penalties for Non-Compliance: The Federal Trade Commission (FTC) is responsible for enforcing its Privacy of Consumer Financial Information Rule (Privacy Rule)[6]. Non-compliance with the GLBA can lead to severe penalties, including imprisonment for up to five years, fines, or both[12].
-    Compliance Difficulty: Given the breadth of the GLBA’s requirements and the need for each individual financial institution to establish procedures and safeguards that reflect its unique risks and needs, establishing GLBA compliance can present a number of challenges[11].
-    Benefits/Value: The GLBA modernized the financial industry, fostering innovation and competition[3]. It also introduced transparency in information-sharing practices, giving consumers more control[8].
-    Drawbacks/Challenges/Weaknesses: Critics argue that the GLBA has less substance to it when it comes to privacy and security guidelines than other laws, such as HIPAA[19]. They also argue that the implementation of GLBA can be costly and time-consuming for businesses[7].
+***
+
+### Gramm-Leach-Bliley Act (GLBA)
+
+**History and Background: **The GLBA, also known as the Financial Services Modernization Act of 1999, was enacted on November 12, 1999[21][13]. It was introduced in response to the financial failures of the Great Depression[4]. The Act was introduced by Senator Phil Gramm and Representatives James Leach[21].
+    
+**General Description:** GLBA is a U.S. federal law that modernized compliance requirements for financial services[13]. It requires financial institutions to explain their information-sharing practices to their customers and to safeguard sensitive data[2][13].
+    
+**Who Must Comply:** The Act applies to all businesses, regardless of size, that are ‘significantly engaged’ in providing financial products or services[13].
+    
+**Specific Controls/Requirements:** The GLBA requires financial institutions to adopt internal procedures for ensuring accuracy of financial statements and makes the CEO and CFO directly responsible for the accuracy, documentation, and submission of the financial reports and internal control structure[10].
+    
+**Enforcement Mechanisms and Penalties for Non-Compliance:** The Federal Trade Commission (FTC) is responsible for enforcing its Privacy of Consumer Financial Information Rule (Privacy Rule)[6]. Non-compliance with the GLBA can lead to severe penalties, including imprisonment for up to five years, fines, or both[12].
+    
+**Compliance Difficulty:** Given the breadth of the GLBA’s requirements and the need for each individual financial institution to establish procedures and safeguards that reflect its unique risks and needs, establishing GLBA compliance can present a number of challenges[11].
+    
+**Benefits/Value:** The GLBA modernized the financial industry, fostering innovation and competition[3]. It also introduced transparency in information-sharing practices, giving consumers more control[8].
+    
+**Drawbacks/Challenges/Weaknesses:** Critics argue that the GLBA has less substance to it when it comes to privacy and security guidelines than other laws, such as HIPAA[19]. They also argue that the implementation of GLBA can be costly and time-consuming for businesses[7].
+
+***
 
 Sarbanes-Oxley Act (SOX)
 
