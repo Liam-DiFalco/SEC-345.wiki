@@ -17,7 +17,11 @@
 **Benefits/Value:** HIPAA has helped to streamline administrative healthcare functions, improve efficiency in the healthcare industry, and ensure that protected health information is shared securely.
 
 **Drawbacks/Challenges/Weaknesses:** HIPAA regulations place a large and expensive burden on companies that have access to your private health data by adding to the workload of health care providers and others.
+
+***
+
 ### Payment Card Industry Data Security Standard (PCI-DSS)
+
 **History and Background:**  PCI-DSS was introduced in 2004 by the five major credit card companies:  American Express, Discover Financial Services, JCB, MasterCard, and  Visa. The standard was created in response to the rise in credit card fraud.
 
 **General Description:** PCI-DSS is a set of security standards designed to safeguard sensitive credit and debit card information. It is administered by the Payment Card Industry  Security Standards Council.
