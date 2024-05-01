@@ -18,12 +18,15 @@
 
 ### Payment Card Industry Data Security Standard (PCI-DSS)
 
-    History and Background: PCI-DSS was introduced in 2004 by the five major credit card companies: American Express, Discover Financial Services, JCB, MasterCard, and Visa[20]. The standard was created in response to the rise in credit card fraud[20].
-    General Description: PCI-DSS is a set of security standards designed to safeguard sensitive credit and debit card information[33]. It is administered by the Payment Card Industry Security Standards Council[32].
-    Who Must Comply: Any organization that handles card transactions, including storing, processing, or transmitting data, must comply[33].
+**History and Background:** PCI-DSS was introduced in 2004 by the five major credit card companies: American Express, Discover Financial Services, JCB, MasterCard, and Visa[20]. The standard was created in response to the rise in credit card fraud[20].
+    
+**General Description:** PCI-DSS is a set of security standards designed to safeguard sensitive credit and debit card information[33]. It is administered by the Payment Card Industry Security Standards Council[32].
+    
+**Who Must Comply:** Any organization that handles card transactions, including storing, processing, or transmitting data, must comply[33].
     Specific Controls/Requirements: The PCI-DSS framework includes 6 logically connected information security control group areas[20].
     Enforcement Mechanisms and Penalties for Non-Compliance: Enforcement of PCI-DSS is not by law or government regulations but rather self-governed by the credit card industry itself[20].
-    Compliance Difficulty: Compliance with PCI-DSS can be challenging due to the stringent security controls it requires[27].
+    
+**Compliance Difficulty:** Compliance with PCI-DSS can be challenging due to the stringent security controls it requires[27].
     Benefits/Value: PCI-DSS helps to reduce credit card data breaches and fraud[21].
     Drawbacks/Challenges/Weaknesses: The implementation of PCI-DSS can be costly and time-consuming for businesses[27].
 
