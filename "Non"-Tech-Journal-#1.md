@@ -31,10 +31,15 @@
     Specific Controls/Requirements: The PCI-DSS framework includes 6 logically connected information security control group areas[20].
     Enforcement Mechanisms and Penalties for Non-Compliance: Enforcement of PCI-DSS is not by law or government regulations but rather self-governed by the credit card industry itself[20].
     
-**Compliance Difficulty:** Compliance with PCI-DSS can be challenging due to the stringent security controls it requires[27].
-    Benefits/Value: PCI-DSS helps to reduce credit card data breaches and fraud[21].
-    Drawbacks/Challenges/Weaknesses: The implementation of PCI-DSS can be costly and time-consuming for businesses[27].
+**Specific Controls/Requirements** The PCI-DSS framework includes 6 logically connected information security control group areas10.
 
+**Enforcement Mechanisms and Penalties for Non-Compliance:** Enforcement of PCI-DSS is not by law or government regulations but rather self-governed by the credit card industry itself10.
+
+**Compliance Difficulty:** Compliance with PCI-DSS can be challenging due to the stringent security controls it requires7.
+
+**Benefits/Value:** PCI-DSS helps to reduce credit card data breaches and fraud12.
+
+**Drawbacks/Challenges/Weaknesses:** The implementation of PCI-DSS can be costly and time-consuming for businesses
 
 ***
 
