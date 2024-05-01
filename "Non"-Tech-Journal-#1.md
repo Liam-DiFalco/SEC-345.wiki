@@ -16,6 +16,8 @@
 
 **Drawbacks/Challenges/Weaknesses:** HIPAA regulations place a large and expensive burden on companies who have access to your private health data by adding to the workload of health care providers and others[29].
 
+***
+
 ### Payment Card Industry Data Security Standard (PCI-DSS)
 
 **History and Background:** PCI-DSS was introduced in 2004 by the five major credit card companies: American Express, Discover Financial Services, JCB, MasterCard, and Visa[20]. The standard was created in response to the rise in credit card fraud[20].
