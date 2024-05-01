@@ -63,13 +63,20 @@
 
 ***
 
-Sarbanes-Oxley Act (SOX)
+### Sarbanes-Oxley Act (SOX)
 
-    History and Background: The SOX Act is a federal act passed in 2002 with bipartisan congressional support to improve auditing and public disclosure in response to several accounting scandals in the early-2000s[14][21]. The act was named after the bill sponsors, Senator Paul Sarbanes and Representative Michael Oxley[14].
-    General Description: The SOX Act is a U.S. law to protect investors by preventing fraudulent accounting and financial practices at publicly traded companies[13][15]. It imposed a number of reporting, accounting, and data retention mandates to ensure that business practices at big companies remain above board[13].
-    Who Must Comply: The Act applies to all publicly traded companies in the U.S. and international companies that have registered equity or debt securities with the Securities and Exchange Commission as well as the accounting firms that provide auditing services to them[15].
-    Specific Controls/Requirements: The SOX Act requires all financial reports to include an Internal Controls Report. This shows that a company’s financial data are accurate (within 5% variance) and adequate controls are in place to safeguard financial data. Year-end financial dislosure reports are also a requirement[15].
-    Enforcement Mechanisms and Penalties for Non-Compliance: The Act also increased the oversight role of boards of directors and the independence of the outside auditors who review the accuracy of corporate financial statements[15]. Non-compliance with the SOX Act can lead to penalties, including fines and imprisonment for up to 20 years[15].
-    Compliance Difficulty: Compliance with the SOX Act can be challenging due to the stringent controls it requires[7].
-    Benefits/Value: The SOX Act helps to protect investors by improving the accuracy and reliability of corporate disclosures[15].
-    Drawbacks/Challenges/Weaknesses: Critics argue that the costs of complying with SOX can be high and thus can pose a burden, especially on smaller companies
+**History and Background:** The SOX Act is a federal act passed in 2002 with bipartisan congressional support to improve auditing and public disclosure in response to several accounting scandals in the early-2000s[14][21]. The act was named after the bill sponsors, Senator Paul Sarbanes and Representative Michael Oxley[14].
+    
+**General Description: **The SOX Act is a U.S. law to protect investors by preventing fraudulent accounting and financial practices at publicly traded companies[13][15]. It imposed a number of reporting, accounting, and data retention mandates to ensure that business practices at big companies remain above board[13].
+    
+**Who Must Comply:** The Act applies to all publicly traded companies in the U.S. and international companies that have registered equity or debt securities with the Securities and Exchange Commission as well as the accounting firms that provide auditing services to them[15].
+    
+**Specific Controls/Requirements:** The SOX Act requires all financial reports to include an Internal Controls Report. This shows that a company’s financial data are accurate (within 5% variance) and adequate controls are in place to safeguard financial data. Year-end financial dislosure reports are also a requirement[15].
+    
+**Enforcement Mechanisms and Penalties for Non-Compliance:** The Act also increased the oversight role of boards of directors and the independence of the outside auditors who review the accuracy of corporate financial statements[15]. Non-compliance with the SOX Act can lead to penalties, including fines and imprisonment for up to 20 years[15].
+    
+**Compliance Difficulty:** Compliance with the SOX Act can be challenging due to the stringent controls it requires[7].
+    
+**Benefits/Value:** The SOX Act helps to protect investors by improving the accuracy and reliability of corporate disclosures[15].
+    
+**Drawbacks/Challenges/Weaknesses:** Critics argue that the costs of complying with SOX can be high and thus can pose a burden, especially on smaller companies
