@@ -2,4 +2,4 @@
 
 ***
 
-- "Non" Tech Journal #1
+["Non" Tech Journal #1](https://github.com/Liam-DiFalco/SEC-345/wiki/%22Non%22-Tech-Journal-%231)
