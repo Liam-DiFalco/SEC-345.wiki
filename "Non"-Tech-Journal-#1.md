@@ -1,6 +1,6 @@
 Health Insurance Portability and Accountability Act (HIPAA)
 
-** History and Background:** HIPAA was signed into law on August 21, 1996[8]. The primary intent was to ensure portability and continuity of health insurance coverage for millions of Americans[8]. It was created by Congress and signed by President Bill Clinton[8].
+**History and Background:** HIPAA was signed into law on August 21, 1996[8]. The primary intent was to ensure portability and continuity of health insurance coverage for millions of Americans[8]. It was created by Congress and signed by President Bill Clinton[8].
 
 **General Description:** HIPAA is a federal law that required the creation of national standards to protect sensitive patient health information from being disclosed without the patient’s consent or knowledge[2]. It introduced measures to ensure the continuity of coverage between jobs, guarantee coverage for employees with pre-existing conditions, and prevent “job lock”[8].
 
@@ -8,13 +8,13 @@ Health Insurance Portability and Accountability Act (HIPAA)
 
 **Specific Controls/Requirements:** The Privacy Rule standards address the use and disclosure of individuals’ health information—called “protected health information” by organizations subject to the Privacy Rule[1]. The Security Rule includes three sets of safeguards that must be complied with by covered entities and business associates: Administrative – covering topics such as risk analyses, workforce clearance, security training, access management, and contingency planning[8].
 
-    **Enforcement Mechanisms and Penalties for Non-Compliance:** The Office for Civil Rights (OCR) has the authority to impose corrective action plans and financial penalties[11]. The penalties for HIPAA violations include civil monetary penalties ranging from $137 to $68,928 per violation, depending on the level of culpability[17].
+**Enforcement Mechanisms and Penalties for Non-Compliance:** The Office for Civil Rights (OCR) has the authority to impose corrective action plans and financial penalties[11]. The penalties for HIPAA violations include civil monetary penalties ranging from $137 to $68,928 per violation, depending on the level of culpability[17].
 
-    **Compliance Difficulty:** HIPAA compliance can be challenging due to the administrative requirements it imposes on healthcare providers[27].
+**Compliance Difficulty:** HIPAA compliance can be challenging due to the administrative requirements it imposes on healthcare providers[27].
 
-    **Benefits/Value:** HIPAA has helped to streamline administrative healthcare functions, improve efficiency in the healthcare industry, and ensure that protected health information is shared securely[25].
+**Benefits/Value:** HIPAA has helped to streamline administrative healthcare functions, improve efficiency in the healthcare industry, and ensure that protected health information is shared securely[25].
 
-    **Drawbacks/Challenges/Weaknesses:** HIPAA regulations place a large and expensive burden on companies who have access to your private health data by adding to the workload of health care providers and others[29].
+**Drawbacks/Challenges/Weaknesses:** HIPAA regulations place a large and expensive burden on companies who have access to your private health data by adding to the workload of health care providers and others[29].
 
 ### Payment Card Industry Data Security Standard (PCI-DSS)
 
