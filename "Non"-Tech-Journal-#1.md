@@ -1,4 +1,4 @@
-### Health Insurance Portability and Accountability Act (HIPAA)
+Health Insurance Portability and Accountability Act (HIPAA)
 
    ** History and Background:** HIPAA was signed into law on August 21, 1996[8]. The primary intent was to ensure portability and continuity of health insurance coverage for millions of Americans[8]. It was created by Congress and signed by President Bill Clinton[8].
 
