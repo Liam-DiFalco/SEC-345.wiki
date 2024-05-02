@@ -1,5 +1,5 @@
 ## Types of Bias:
-
+***
 - **Motivational Bias:** This bias occurs when people make decisions that are influenced by their motivations, desires, or goals, rather than based on objective facts.
 - **Nonverbal Bias:** This refers to biases that are influenced by nonverbal cues such as body language, tone of voice, or facial expressions.
 - **Cognitive Bias:** These are systematic errors in thinking that can lead to poor decisions. They include:
@@ -15,3 +15,16 @@
 > - **Ostrich Effect:** The decision to ignore dangerous or negative information by “burying” one’s head in the sand, like an ostrich.- 
 > - **Outcome Bias:** Judging a decision based on the outcome rather than how exactly the decision was made in the moment.
 > - **Overconfidence:** Excessive confidence in one’s own answers to questions.
+
+## Risk Management Framework (RMF): 
+***
+The **RMF** is a detailed and flexible risk-focused approach that combines security, privacy, and cyber supply chain risk management activities into the system development life cycle. The **RMF** process includes the following steps:
+- **Prepare:** Essential activities to prepare the organization to manage security and privacy risks.
+- **Categorize:** Categorize the system and information processed, stored, and transmitted based on an impact analysis.
+- **Select:** Select the set of **NIST SP-800-53** controls to protect the system based on risk assessments.
+- **Implement:** Implement the controls and document how controls are deployed.
+- **Assess:** Determine if the controls are in place, operating as intended, and producing the desired results.
+- **Authorize:** A senior official makes a risk-based decision to authorize the system to operate.
+- **Monitor:** Continuously monitor control implementation and risks to the system.
+
+
